@@ -1,0 +1,75 @@
+.error{
+    color: red;
+}
+body{
+    background-color: #f2f2f2;
+}
+.sec{
+    position: relative;
+    max-width: 320px;
+    border: 1px solid gainsboro;
+    margin: auto;
+    border-radius: 10px;
+    padding: 1rem 2rem;
+    height: fit-content;
+    background: #FFFFFF;
+    box-shadow: 0px 187px 75px rgba(0, 0, 0, 0.01), 0px 105px 63px rgba(0, 0, 0, 0.05), 0px 47px 47px rgba(0, 0, 0, 0.09), 0px 12px 26px rgba(0, 0, 0, 0.1), 0px 0px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 13px;
+}
+.p{
+    font-size:x-large;
+    font-weight: bolder;
+    text-align: center;
+}
+.email-pass{
+    width: 90%;
+    height: 30px;
+}
+.email-pass:hover{
+    border-radius: 4px;
+    border-color: black;
+}
+.btn{
+    width: 93%;
+    height: 35px;
+    background-color: #0066ff;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: #005ce6;
+    border-radius: 7px;
+    font-size: 16.5px;  
+}
+.label{ 
+    font-weight: bold;
+}
+.d{
+    text-align:right;
+    margin-right:7%;
+}
+.a{
+    color: blue;
+}
+.ipt{
+     width: 90%;
+     height: 30px;
+}         
+.ipt:hover{
+    border-radius: 4px;
+    border-color: black;
+}
+.ipt1{
+    width: 43%;
+    height: 30px;
+}         
+.ipt1:hover{
+    border-radius: 4px;
+    border-color: black;
+}
+.d{
+    text-align:right;
+    margin-right:7%;
+}
